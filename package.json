@@ -8,20 +8,20 @@
     "build": "vite build"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "4.1",
+    "@vitejs/plugin-react": "6.0",
     "autoprefixer": "^10.4.17",
-    "postcss": "^8.4.35",
-    "tailwindcss": "^3.4.1",
-    "vite": "^4.5.0"
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1",
+    "vite": "^8.0.16"
   },
   "dependencies": {
-    "@react-three/drei": "^9.88.7",
+    "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.15.8",
     "leva": "^0.9.35",
     "r3f-perf": "^7.1.2",
     "react": "18.2",
     "react-dom": "18.2",
     "three": "^0.158.0",
-    "vite-plugin-glsl": "^1.1.2"
+    "vite-plugin-glsl": "^1.6.0"
   }
 }
